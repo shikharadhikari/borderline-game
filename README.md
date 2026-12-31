@@ -2,11 +2,8 @@
 
 Twenty geography games in one static page. No server, no database.
 
-## Put it online (Cloudflare Pages, free)
-1. Open `dist/index.html` in a text editor. Near the top, find `window.SITE={report:''}` and put your email (or a form link) between the quotes. This turns on "Report a wrong answer".
-2. Once you know your web address, in the same file change `content="og.png"` to `content="https://YOUR-ADDRESS/og.png"` so link previews show the picture.
-3. Sign in at dash.cloudflare.com, open Workers & Pages, create a Pages project with "Upload assets", and drop in the `dist` folder's `index.html`, `og.png` and `apple-touch-icon.png`.
-4. Open the address on your phone. Play a game, share a party link with a friend.
+## Web Link
+[Game](https://borderline.quest)
 
 ## Rebuild
 `cd src && python3 build.py`
