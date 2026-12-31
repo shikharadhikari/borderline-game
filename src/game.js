@@ -31,8 +31,7 @@ function home(){
   const el=page(`<div class="hero">${ART.hero}<h1>Borderline</h1></div>
     <nav class="chips" aria-label="Game types">${SHELVES.map((s,i)=>`<button data-s="${i}">${s[0]}</button>`).join('')}</nav>
     <div class="shelf">${cover('daily',MODES.daily,'wide')}</div>
-    ${SHELVES.map(([t,ks],i)=>`<section class="stack" id="shelf${i}"><h2>${t}</h2><div class="shelf">${ks.map(k=>cover(k,MODES[k])).join('')}</div></section>`).join('')}
-    <a class="dev-credit" href="https://shikharadhikari.com.np" target="_blank" rel="noopener noreferrer">More games at shikharadhikari.com.np</a>`);
+    ${SHELVES.map(([t,ks],i)=>`<section class="stack" id="shelf${i}"><h2>${t}</h2><div class="shelf">${ks.map(k=>cover(k,MODES[k])).join('')}</div></section>`).join('')}`);
   el.querySelectorAll('.chips button').forEach(b=>b.onclick=()=>$('#shelf'+b.dataset.s,el).scrollIntoView({behavior:'smooth'}));
   el.querySelectorAll('.cover').forEach(b=>b.onclick=()=>{const k=b.dataset.m;if(k==='daily'&&played)results(day);else title(k)});
 }
@@ -147,7 +146,6 @@ const PAGES={
     <p>Cities: <a href="https://www.geonames.org" target="_blank" rel="noopener">GeoNames</a> (CC BY 4.0), through all-the-cities.</p>
     <p>Map: <a href="https://www.naturalearthdata.com" target="_blank" rel="noopener">Natural Earth</a> (public domain). Flags: <a href="https://github.com/lipis/flag-icons" target="_blank" rel="noopener">flag-icons</a> (MIT). Fonts: Lilita One and Nunito (SIL Open Font License).</p></div>
     <div class="panel stack"><h3>About the map</h3><p>“Country” means the 193 UN members plus Kosovo, Palestine, Taiwan and Vatican City. India’s borders follow India’s official map. Outlines are simplified for play and are not a legal reference.</p></div>
-    <a class="dev-credit" href="https://shikharadhikari.com.np" target="_blank" rel="noopener noreferrer">More games at shikharadhikari.com.np</a>
     ${to?'<div id="contact"></div>':''}`);
     if(to)$('#contact',el).appendChild(reportBox('About Borderline: '))}
 };
