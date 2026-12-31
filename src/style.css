@@ -91,3 +91,21 @@ input[type=range]{width:100%;max-width:420px;accent-color:var(--c);padding:0;bor
 .report{background:none;border:0;box-shadow:none;color:var(--mute);font-size:.85rem;text-decoration:underline;align-self:center;padding:6px}.report-box{word-break:break-word}
 .panel a{color:var(--ink)}
 .turns summary{color:var(--mute);font-size:.9rem}
+
+
+/* Developer credit */
+.dev-credit {
+  display: block;
+  width: fit-content;
+  margin: 16px auto;
+  padding: 6px 10px;
+  font: inherit;
+  font-size: 13px;
+  color: inherit;
+  opacity: 0.75;
+}
+
+.dev-credit:hover,
+.dev-credit:focus-visible {
+  opacity: 1;
+}
